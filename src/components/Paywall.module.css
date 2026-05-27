@@ -1,0 +1,21 @@
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 24px; }
+.modal { background: var(--white); border-radius: var(--radius-xl); padding: 40px; max-width: 560px; width: 100%; position: relative; }
+.close { position: absolute; top: 16px; right: 16px; font-size: 16px; color: var(--gray-400); background: none; border: none; cursor: pointer; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+.close:hover { background: var(--gray-100); color: var(--black); }
+.header { text-align: center; margin-bottom: 32px; }
+.icon { font-size: 36px; margin-bottom: 12px; }
+.header h2 { font-family: var(--font-serif); font-size: 26px; font-weight: 400; margin-bottom: 8px; }
+.header p { font-size: 15px; color: var(--gray-600); }
+.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+.plan { border: 1px solid var(--gray-100); border-radius: var(--radius-lg); padding: 24px; }
+.planName { font-size: 13px; font-weight: 500; color: var(--gray-600); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+.planPrice { font-family: var(--font-serif); font-size: 32px; font-weight: 400; color: var(--black); margin-bottom: 16px; }
+.planPrice span { font-family: var(--font-sans); font-size: 13px; color: var(--gray-400); }
+.planFeatures { list-style: none; display: flex; flex-direction: column; gap: 7px; margin-bottom: 20px; }
+.planFeatures li { font-size: 13px; color: var(--gray-600); }
+.planBtnPrimary { width: 100%; padding: 11px; font-size: 14px; font-weight: 500; background: var(--black); color: var(--white); border-radius: var(--radius-sm); border: none; cursor: pointer; transition: opacity 0.15s; }
+.planBtnPrimary:hover { opacity: 0.82; }
+.planBtn { width: 100%; padding: 11px; font-size: 14px; font-weight: 500; background: transparent; color: var(--black); border: 1px solid var(--gray-200); border-radius: var(--radius-sm); cursor: pointer; transition: border-color 0.15s; }
+.planBtn:hover { border-color: var(--gray-400); }
+.dismiss { display: block; width: 100%; text-align: center; font-size: 13px; color: var(--gray-400); background: none; border: none; cursor: pointer; padding: 8px; }
+.dismiss:hover { color: var(--black); }
